@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "Lina's Notebook",
+    "slug": "ll-notebook",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#fff"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "package": "com.feliceiro.llnotebook"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-web-browser",
+      "expo-sqlite"
+    ],
+    "owner": "feliceiro",
+    "extra": {
+      "eas": {
+        "projectId": "02fc2184-b5f4-42e2-a341-f35a49fe0ca1"
+      }
+    }
+  }
+}
